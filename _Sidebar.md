@@ -1,6 +1,6 @@
 ### DDM Wigs & More
 
-- **[[Home|Accueil]]**
+- **[[Accueil|Home]]**
 - [[Développement local]]
 - [[Déploiement]]
 - [[Base de données]]
