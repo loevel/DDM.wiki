@@ -1,0 +1,1 @@
+Initialisation du wiki. Le contenu complet arrive par git push.
